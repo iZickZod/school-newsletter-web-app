@@ -1,0 +1,214 @@
+
+<!-- 
+    Project: UMBC Student Newspaper Website
+    Author: Onadi Atique, modified by Arikah Moughal , 
+    Date: 04/07/2025
+    Description: This is the homepage for the UMBC Newspaper Website 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UMBC Student Newspaper Homepage</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        header img {
+            height: 60px;
+            margin-right: 20px;
+        }
+
+        header h1 {
+            flex: 1;
+            text-align: center;
+            font-size: 32px;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #ffc107;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 28px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #fff;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        form label {
+            font-weight: bold;
+        }
+
+        form input, form select {
+            width: 100%;
+            padding: 8px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        form input[type="submit"] {
+            background-color: #ffc107;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        form input[type="submit"]:hover {
+            background-color: #e0a800;
+        }
+
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        p.intro {
+            font-size: 18px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="umbc-logo.png" alt="UMBC Logo">
+        <h1 style="text-align: center;"> MyUMBC News </h1>
+    </header>
+
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="crime.html">Crime Reports</a>
+        <a href="student.html">Student Feed</a>
+        <a href="sportsfeed.html">Sports Feed</a>
+        <a href="clubs.html">Clubs & Orgs</a>
+    </nav>
+
+    <div class="container">
+        <p class="intro">
+            Welcome to the official student newspaper of UMBC! We're delivering the latest campus news, student opinions, event coverage, and community stories.
+        </p>
+
+        <h2>Upcoming Events</h2>
+        <table>
+            <tr>
+                <th>Organizer</th>
+                <th>Date & Time</th>
+                <th>Title</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+                <td>Student Government Association</td>
+                <td>Monday, April 14th, 6:00 pm - 8:00 pm</td>
+                <td>Mid-Semester Check-In Meeting</td>
+                <td>University Center</td>
+            </tr>
+            <tr>
+                <td>Student Events Board</td>
+                <td>Friday, April 18th, 10:00 am - 12:00 pm</td>
+                <td>Sip & Paint</td>
+                <td>SportsZone, Commons</td>
+            </tr>
+            <tr>
+                <td>HackUMBC</td>
+                <td>Monday, May 5th, 10:00 am - 12:00 pm</td>
+                <td>Code Rush</td>
+                <td>ITE</td>
+            </tr>
+            <<tr>
+                <td>Pre-Medical Society</td>
+                <td>Wednesday, May 7th, 12:00 pm - 2:00 pm</td>
+                <td>Med School Q&A</td>
+                <td>Fireside Lounge, Commons</td>
+            </tr>
+        </table>
+
+        <h2>Contact Us</h2>
+        <form action="submit.php" method="post">
+            <label for="name">Name: <span style="color: red;">*</span></label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email: <span style="color: red;">*</span></label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="campusid">Campus ID: <span style="color: red;">*</span></label>
+            <input type="text" id="campusid" name="campusid" required>
+
+            <label for="grade">Class Grade:</label>
+            <select id="grade" name="grade">
+                <option value="">--Select Grade--</option>
+                <option value="Freshman">Freshman</option>
+                <option value="Sophomore">Sophomore</option>
+                <option value="Junior">Junior</option>
+                <option value="Senior">Senior</option>
+            </select>
+
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments" rows="6" placeholder="Share any questions, comments, or concerns!"></textarea><br>
+
+            <label for="articleLink">Article Link (optional): </label>
+            <input type="url" id="articleLink" name="articleLink" placeholder="Share an article with us!">
+
+            <input type="submit" value="Submit">
+            
+        </form>
+    </div>
+
+    <footer>
+        &copy; 2025 UMBC Student Newspaper. All rights reserved.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!--Project: UMBC Student Newspaper Website
+Author: by Arikah Moughal , 
+Date: 04/07/2025
+Description: This is the student feed page for the UMBC Newspaper Website 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UMBC Student News Feed</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f7f7f7;
+        color: #333;
+    }
+    header {
+        background-color: #000;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+    }
+    nav {
+        background-color: #ffc107;
+        padding: 10px;
+        text-align: center;
+    }
+    nav a {
+        margin: 0 15px;
+        color: #000;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    .container {
+        width: 90%;
+        max-width: 1000px;
+        margin: 20px auto;
+    }
+    .news-card {
+        background-color: #fff;
+        border: 1px solid #ccc;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 6px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .news-card h2 {
+        margin-top: 0;
+    }
+    .news-card p.date {
+        font-size: 0.9em;
+        color: #777;
+    }
+    footer {
+        background-color: #000;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+<header>
+    <img src="umbc-logo.png" alt="UMBC Logo" style="position: absolute; top: 0; left: 0; width: 8%;">
+    <h1> UMBC Student News Feed</h1>
+</header>
+<nav>
+    <a href="homepage.html">Home</a>
+    <a href="crime.html">Crime Reports</a>
+    <a href="student.html">Student Feed</a>
+    <a href="sports.html">Sports Feed</a>
+    <a href="clubs.html">Clubs & Orgs</a>
+</nav>
+<div class="container">
+    <div class="news-card">
+        <h2>Student Council Launches Mental Health Week</h2>
+        <p class="date">Posted April 7, 2025 by Maria Lopez</p>
+        <p>
+            UMBC's Student Council kicked off Mental Health Awareness Week with workshops, free counseling, and stress relief events across campus.
+            The initiative aims to promote student well-being during midterms.
+        </p>
+    </div>
+    <div class="news-card">
+        <h2>Commons Café Introduces New Vegan Menu</h2>
+        <p class="date">Posted April 6, 2025 by David Kim</p>
+        <p>
+            The Commons Café has expanded its menu to include a variety of vegan-friendly options in response to growing demand. New items include plant-based wraps, smoothies, and desserts.
+        </p>
+    </div>
+    <div class="news-card">
+        <h2>Students to Present at Undergraduate Research Conference</h2>
+        <p class="date">Posted April 5, 2025 by Onadi Atique</p>
+        <p>
+            Over 50 UMBC students will showcase their research projects at the annual URCAD (Undergraduate Research and Creative Achievement Day).
+            Topics range from computer science to psychology.
+        </p>
+    </div>
+</div>
+<footer>
+    &copy; 2025 UMBC Student Newspaper. All rights reserved.
+</footer>
+</body>
+</html>
+

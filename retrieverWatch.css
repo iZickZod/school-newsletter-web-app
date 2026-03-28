@@ -1,0 +1,128 @@
+/* CSS code by John Lian - Lead Analyst */
+
+/* Main font and background color for web page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+    color: black;
+  }
+  
+  /* Header content mods */
+  header {
+    background-color: white;
+    padding: 30px 0;
+    text-align: center;
+  }
+  
+  /* Layout for the header content's positioning (be careful editing this part) */
+  .header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  /* Dog logo mods */
+  .logo {
+    width: 150px;
+    height: auto;
+  }
+  
+  /* Left side paw logo */
+  .left-side {
+      order: -1; /* This should keep the paw logo to the left side */
+      }
+  
+  
+  
+  /* Title/subtitle font and size */
+  .titles h1 {
+    margin: 0;
+    font-size: 60px;
+    font-weight: bold;
+  }
+  
+  .titles h2 {
+    margin: 10px 0 0 0;
+    font-size: 30px;
+    color: gold;
+  }
+  
+  /* Report box containers */
+  .reports {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 30px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Modifications for each report box */
+  .reportBox {
+    border: 1px solid gray;
+    padding: 25px;
+    width: 300px;
+    background-color: white;
+    box-shadow: 3px 3px 10px  gray;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    height: 340px;
+  }
+  
+  /* Report box styling of title */
+  .reportBox h3 {
+    margin-top: 0;
+    font-size: 24px;
+  }
+  
+  /* Location/Date styling using only <i> */
+  .reportBox i {
+    display: block;
+    margin-bottom: 12px;
+    color: gray;
+    font-style: italic;
+  }
+  
+  .reportBox p {
+    font-size: 16px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+  }
+  
+  .reportBox a {
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: auto;
+    align-self: flex-start;
+  }
+  
+  /* When a user hovers over link the text will be underlined and change to blue */
+  .reportBox a:hover {
+    text-decoration: underline;
+    color: blue;
+  }
+  
+  /* Footer styles */
+  footer {
+    background-color: whitesmoke;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 40px;
+    color: black;
+    font-size: 14px;
+  }
+  
+  .footer-content p {
+    margin: 10px 0;
+  }
+  
+  
